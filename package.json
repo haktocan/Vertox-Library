@@ -1,0 +1,9 @@
+{
+  "name": "vortexui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A modular, Studio-compatible Roblox UI library.",
+  "scripts": {
+    "build": "node build/bundle.js"
+  }
+}

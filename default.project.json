@@ -1,0 +1,24 @@
+{
+  "name": "VortexUI",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "VortexUI": {
+        "$path": "src"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "VortexExample": {
+          "$path": "Example.lua"
+        },
+        "VortexExampleRunner": {
+          "$path": "ExampleRunner.client.lua"
+        }
+      }
+    }
+  }
+}
